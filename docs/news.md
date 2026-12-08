@@ -2,6 +2,23 @@
 
 ## 2026
 
+- **祝贺符荣峻、方申同学获第十三届五校联盟博士生学术论坛口头报告奖**
+  <br/>2026年11月28日
+  <br/>第十三届五校联盟博士生学术论坛于2026年11月26日至28日在清华大学举行。课题组符荣峻同学荣获口头报告一等奖，方申同学荣获口头报告二等奖。祝贺两位同学！
+  <br/><span style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.75rem; max-width:520px; margin:0.75rem auto 1rem;">
+    <span style="display:block; flex:1 1 200px; max-width:250px; text-align:center;">
+      <a href="five-university-forum-2026-first-prize.jpg" target="_blank" rel="noopener" style="display:block; border:0;"><img src="five-university-forum-2026-first-prize.jpg" alt="第十三届五校联盟博士生学术论坛口头报告一等奖颁奖合影" style="display:block; width:100%; height:auto; border-radius:4px;" /></a>
+      <span style="display:block; margin-top:0.35rem; font-size:0.75rem; line-height:1.4; opacity:0.75;">口头报告一等奖颁奖合影</span>
+    </span>
+    <span style="display:block; flex:1 1 200px; max-width:250px; text-align:center;">
+      <a href="five-university-forum-2026-second-prize.jpg" target="_blank" rel="noopener" style="display:block; border:0;"><img src="five-university-forum-2026-second-prize.jpg" alt="第十三届五校联盟博士生学术论坛口头报告二等奖颁奖合影" style="display:block; width:100%; height:auto; border-radius:4px;" /></a>
+      <span style="display:block; margin-top:0.35rem; font-size:0.75rem; line-height:1.4; opacity:0.75;">口头报告二等奖颁奖合影</span>
+    </span>
+  </span>
+  <br/>[论坛报道](https://www.phys.tsinghua.edu.cn/info/1289/6950.htm)
+  <br/>
+  <br/>
+
 - **邵鼎煜老师受邀在CERN理论部QCD Seminar作学术报告**
   <br/>2026年10月12日
   <br/>邵鼎煜老师受邀在欧洲核子研究中心（CERN）理论部QCD Seminar作学术报告，介绍课题组在高阶量子色动力学计算、核子精确成像以及对撞机事件中量子退相干等方向的研究进展。
